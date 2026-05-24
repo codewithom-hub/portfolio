@@ -1,0 +1,6 @@
+.contact-links{
+   display: flex;
+   flex-direction: row;
+   gap: 70px;
+   font-size: larger;
+}
