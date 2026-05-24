@@ -33,7 +33,7 @@ const Footer = () => {
             flex
             items-center
             justify-center
-            md:justify-start
+            md:justify-center
             gap-8
             text-4xl
             md:text-5xl
@@ -119,7 +119,6 @@ const Footer = () => {
               font-bold
               mb-5
               text-center
-              md:text-left
             "
           >
             Contact
@@ -132,8 +131,7 @@ const Footer = () => {
               md:text-2xl
               text-black/80
               text-center
-              md:text-left
-              wrap-break-words
+              text-nowrap
             "
           >
 

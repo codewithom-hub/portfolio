@@ -15,7 +15,7 @@ import { IoPersonCircleOutline } from "react-icons/io5";
 
 const Hero = () => {
   return (
-    <section id="home" className="min-h-screen bg-[#d9d9d9] px-10 py-6">
+    <section id="home" className=" min-h-screen bg-[#d9d9d9] px-10 py-6">
 
       {/* NAVBAR */}
       <nav className="flex items-center justify-between">
@@ -33,7 +33,7 @@ const Hero = () => {
       <div className="grid grid-cols-2 mt-20 items-center">
 
         {/* LEFT */}
-        <div className="space-y-8">
+        <div className="grid md:grid-cols-1 lg:grid-cols-1 space-y-8 pt-20 md:pt-0 lg:pt-0">
 
           <div className="space-y-6">
 

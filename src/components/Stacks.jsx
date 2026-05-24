@@ -105,7 +105,7 @@ const stackData = [
 
 const Stack = () => {
   return (
-    <section id="stack" className="min-h-screen bg-[#d9d9d9] px-8 py-16 overflow-hidden lg:px-20">
+    <section id="stack" className="min-h-screen bg-[#d9d9d9] px-20 py-16 overflow-hidden md:px-20 lg:px-20">
 
       {/* TITLE */}
       <h2 className="text-4xl font-bold mb-14">
@@ -122,12 +122,12 @@ const Stack = () => {
           >
 
             {/* CATEGORY */}
-            <h3 className="text-6xl font-extrabold text-black/70">
+            <h3 className="text-5xl md:text-6xl lg:text-6xl font-extrabold text-black/70">
               {section.category}
             </h3>
 
             {/* ITEMS */}
-            <div className="flex flex-wrap gap-15 pt-9">
+            <div className="flex flex-wrap gap-10 md:gap-15 lg:gap-15 pt-9">
 
               {section.items.map((item, i) => (
                 <div
@@ -135,11 +135,11 @@ const Stack = () => {
                   className="flex items-center gap-3 hover:scale-105 transition duration-300"
                 >
 
-                  <div className="text-5xl">
+                  <div className="text-4xl md:text-5xl lg:text-5xl">
                     {item.icon}
                   </div>
 
-                  <span className="text-4xl font-medium">
+                  <span className="text-lg md:text-4xl lg:text-4xl font-medium">
                     {item.name}
                   </span>
                 </div>

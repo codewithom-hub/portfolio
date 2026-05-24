@@ -76,16 +76,16 @@ const Projects = () => {
   const [activeTab, setActiveTab] = useState("projects");
 
   return (
-    <section id="projects" className="min-h-screen bg-[#d9d9d9] px-20 py-16 overflow-hidden">
+    <section id="projects" className="min-h-screen bg-[#d9d9d9] px-8 md:px-20 md:py-16 lg:px-20 lg:py-16 overflow-hidden">
 
       {/* TAB BUTTONS */}
-      <div className="flex justify-center mb-20">
+      <div className="flex justify-center mb-8 md:mb-20 lg:mb-20 ">
 
-        <div className="bg-[#e8e8e8] rounded-full p-3 flex gap-5 shadow-sm">
+        <div className="bg-[#e8e8e8] rounded-full p-3 flex md:gap-5 lg:gap-5 shadow-sm">
 
           <button
             onClick={() => setActiveTab("projects")}
-            className={`px-10 py-4 rounded-full text-2xl font-bold transition
+            className={`px-10 py-4 rounded-full text-lg md:text-2xl lg:text font-bold transition
               
               ${
                 activeTab === "projects"
@@ -99,7 +99,7 @@ const Projects = () => {
 
           <button
             onClick={() => setActiveTab("certificates")}
-            className={`px-10 py-4 rounded-full text-2xl font-bold transition
+            className={`px-10 py-4 rounded-full text-lg md:text-2xl lg:text font-bold transition
               
               ${
                 activeTab === "certificates"
@@ -121,20 +121,20 @@ const Projects = () => {
           {projectData.map((project, index) => (
             <div
               key={index}
-              className="bg-[#ececec] rounded-[40px] overflow-hidden shadow-sm hover:shadow-lg transition"
+              className="bg-[#ececec] rounded-[40px] overflow-hidden shadow-sm hover:shadow-lg transition-transform ease-in-out"
             >
 
               {/* IMAGE */}
               <img
                 src={project.image}
                 alt={project.title}
-                className="h-60 lg:h-72 w-full object-cover"
+                className="h-60 md:h-72 lg:h-72 w-full object-cover"
               />
 
               {/* CONTENT */}
               <div className="p-8 space-y-5">
 
-                <h2 className="text-3xl lg:text-4xl font-bold">
+                <h2 className="text-2xl md:text-4xl lg:text-4xl font-bold">
                   {project.title}
                 </h2>
 
@@ -188,7 +188,7 @@ const Projects = () => {
           {certificateData.map((cert, index) => (
             <div
               key={index}
-              className="bg-[#ececec] rounded-[40px] overflow-hidden shadow-sm hover:shadow-lg transition"
+              className="bg-[#ececec] rounded-[40px] overflow-hidden shadow-sm hover:shadow-lg transition-transform ease-in-out"
             >
 
               <img
@@ -199,7 +199,7 @@ const Projects = () => {
 
               <div className="p-8">
 
-                <h2 className="text-3xl font-bold mb-3">
+                <h2 className="text-2xl md:text-4xl lg:text-4xl font-bold">
                   {cert.title}
                 </h2>
 

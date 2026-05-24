@@ -83,13 +83,13 @@ const infoCards = [
 
 const About = () => {
   return (
-    <section id="about" className="min-h-screen bg-[#d9d9d9] px-20 py-10 overflow-hidden">
+    <section id="about" className="min-h-screen bg-[#d9d9d9] px-15 md:px-20 lg:px-20 py-10 overflow-hidden">
 
       {/* TITLE */}
       <div className="mb-16">
 
-        <h2 className="text-4xl font-bold lowercase">
-          about me
+        <h2 className="text-2xl md:text-4xl lg:text-4xl font-bold">
+          About me
         </h2>
 
         <div className="w-24 h-1 bg-black mt-2"></div>
@@ -124,17 +124,12 @@ const About = () => {
           </p>
 
           {/* SOCIAL LINKS */}
-          <div className="flex gap-8 text-lg font-medium">
-
-            <button className="hidden hover:text-blue-600 transition">
-              Instagram
-            </button>
-
-            <button className="hover:text-black transition">
+          <div className="flex gap-8 text-lg font-medium justify-center md:items-start lg:items-start">
+            <button className="hover:text-purple-600 transition">
               GitHub
             </button>
 
-            <button className="hover:text-red-500 transition">
+            <button className="hover:text-red-600 transition">
               Email
             </button>
           </div>
@@ -142,7 +137,7 @@ const About = () => {
       </div>
 
       {/* SMALL CARDS */}
-      <div className="grid grid-cols-2 gap-6 mb-16 mt-1 lg:grid-cols-4">
+      <div className="grid grid-cols-2 gap-6 mb-10 md:mb-16 lg:mb-16 mt-1 lg:grid-cols-4">
 
         {skills.map((skill, index) => (
           <div
@@ -150,7 +145,7 @@ const About = () => {
             className="bg-white rounded-xl px-5 py-7 shadow-sm gap-4 lg:flex"
           >
 
-            <div className="text-2xl lg:text-4xl">
+            <div className="flex text-2xl lg:text-4xl justify-center pb-3 md:pb-0 md:items-start lg:pb-0 lg:items-start">
               {skill.icon}
             </div>
 
@@ -159,7 +154,7 @@ const About = () => {
                 {skill.title}
               </h4>
 
-              <p className="hidden text-gray-500 text-sm lg:block">
+              <p className="hidden text-gray-500 text-sm md:block lg:block">
                 {skill.desc}
               </p>
             </div>
@@ -168,21 +163,21 @@ const About = () => {
       </div>
 
       {/* BIG INFO CARDS */}
-      <div className="grid grid-cols-1 gap-10 md:grid-cols-3 lg:grid-col-3">
+      <div className="grid grid-cols-1 gap-5 md:gap-8 lg:gap-8 md:grid-cols-3 lg:grid-col-3">
 
         {infoCards.map((card, index) => (
           <div
             key={index}
-            className="bg-white rounded-2xl p-8 shadow-sm"
+            className="bg-white rounded-2xl p-4 md:p-8 lg:p-8 shadow-sm"
           >
 
             <div className="border-l-4 border-black pl-4">
 
-              <h3 className="font-bold text-2xl mb-5">
+              <h3 className="font-bold text-lg md:text-2xl lg:text-2xl mb-5">
                 {card.title}
               </h3>
 
-              <ul className="space-y-2 text-gray-700">
+              <ul className="space-y-1 text-gray-700 ">
 
                 {card.items.map((item, i) => (
                   <li key={i}>
